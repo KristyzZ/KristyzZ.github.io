@@ -72,5 +72,6 @@
       image: https://raw.githubusercontent.com/KristyzZ/snapkit-macos/HEAD/docs/images/selection.png
       alt: SnapKit selecting an area of the screen
     - name: Byte
+      url: https://github.com/KristyzZ/byte-ios
       summary: A personal, local-first calorie and workout tracker for iPhone that uses on-device Apple Intelligence to estimate meals.
       tags: [Swift, SwiftData, iOS]
