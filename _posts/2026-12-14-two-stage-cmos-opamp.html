@@ -1,0 +1,68 @@
+---
+layout: post
+title: Designing a two-stage CMOS op-amp in 0.18 µm
+---
+<p class="lead">My final project at the Analog IC Design Summer School at National Cheng Kung University (NCKU), done in a team of three: a single-ended differential two-stage operational amplifier, from schematic to verified layout.</p>
+
+<h2>The circuit</h2>
+<img src="/assets/projects/opamp/schematic.png" alt="Schematic of the two-stage op-amp with bias circuit, differential first stage and common-source second stage">
+<p>The schematic was provided by the course and has three parts:</p>
+<ul>
+  <li><strong>Bias circuit</strong> keeps stable reference voltages on the gates of the transistors that feed the amplifier stages.</li>
+  <li><strong>Differential-input first stage</strong> amplifies the difference between Vin+ and Vin−.</li>
+  <li><strong>Common-source second stage</strong> adds more gain and drives the output.</li>
+</ul>
+
+<h2>Design flow</h2>
+<p>Schematic design → pre-layout simulation → layout → physical verification (DRC and LVS) → parasitic extraction → post-layout simulation.</p>
+
+<h2>Layout</h2>
+<img src="/assets/projects/opamp/layout.jpg" alt="Full chip layout of the op-amp">
+<p>The finished amplifier takes 1736.95 µm². The large square on the right is the compensation capacitor.</p>
+
+<h3>Differential pair (M1, M2)</h3>
+<img src="/assets/projects/opamp/diff-pair.jpg" alt="Common-centroid layout of the PMOS differential pair">
+<p>Two PMOS transistors in a common-centroid arrangement. This cancels out systematic process gradients and so reduces offset voltage.</p>
+
+<h3>Tail current source (M5)</h3>
+<img src="/assets/projects/opamp/tail-source.jpg" alt="Layout of the current source transistor">
+<p>Four parallel PMOS fingers supply the current for the differential pair. The cell sits close to the pair to keep the wiring short and the parasitics low.</p>
+
+<h3>Current mirror and second-stage input (M3, M4, M7)</h3>
+<img src="/assets/projects/opamp/mirror.jpg" alt="Layout of the NMOS current mirror and M7">
+<p>M3 and M4 form a current mirror that turns the differential signal into a single-ended one. Their long channels, visible as large gate areas, raise the output resistance and therefore the first-stage gain. M7 is the NMOS of the second stage.</p>
+
+<h3>Second-stage load (M6)</h3>
+<img src="/assets/projects/opamp/second-stage.jpg" alt="Layout of the M6 transistor with dummy structures">
+<p>M6 is the PMOS active load of the output stage. Dummy structures on both sides of the transistor group reduce manufacturing mismatch.</p>
+
+<h3>Compensation (M16 and Cc)</h3>
+<img class="half" src="/assets/projects/opamp/compensation.jpg" alt="Layout of the compensation transistor and capacitor">
+<p>The capacitor Cc between the first-stage output and the amplifier output uses the Miller effect: it creates the dominant pole and pushes the second pole higher in frequency. M16 in series acts as a resistor and adds a zero that further improves stability.</p>
+
+<h2>Verification</h2>
+<p>The layout passed the design rule check (DRC) with no violations, and layout versus schematic (LVS) matched, both in Calibre.</p>
+
+<h2>Results</h2>
+<div class="table">
+<table>
+  <thead><tr><th>Parameter</th><th>Post-layout spec</th><th>Before layout</th><th>After layout</th></tr></thead>
+  <tbody>
+    <tr><td>DC gain</td><td>≥ 63 dB</td><td>67.70 dB</td><td>67.74 dB</td></tr>
+    <tr><td>Phase margin</td><td>≥ 60°</td><td>68.45°</td><td>64.63°</td></tr>
+    <tr><td>Unity-gain bandwidth</td><td>≥ 160 MHz</td><td>178.82 MHz</td><td>178.66 MHz</td></tr>
+    <tr><td>Slew rate</td><td>≥ 75 V/µs</td><td>150.97 V/µs</td><td>104.47 V/µs</td></tr>
+    <tr><td>Power (AC analysis)</td><td>optimise</td><td>546 µW</td><td>542 µW</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Every target was met. Gain and bandwidth barely changed after layout, while phase margin and slew rate dropped because of the added parasitic resistance and capacitance.</p>
+
+<h3>AC response</h3>
+<img src="/assets/projects/opamp/ac.jpg" alt="Bode plot showing gain, phase, phase margin and gain margin">
+<h3>DC transfer and output swing</h3>
+<img src="/assets/projects/opamp/dc.jpg" alt="DC transfer curve and its derivative">
+<p>The slope of the transfer curve is the gain. The output swing is limited by the overdrive voltages of M6 and M7.</p>
+<h3>Step response</h3>
+<img src="/assets/projects/opamp/tran.jpg" alt="Transient response to an input step">
+<p>The slope of the output after the input step is the slew rate, limited mainly by how fast the compensation capacitor can be charged.</p>

@@ -46,6 +46,8 @@
     image: /assets/projects/opamp-layout.jpg
     alt: Chip layout of the two-stage op-amp
     fit: chip
+    url: /blog/2026/12/two-stage-cmos-opamp/
+    writeup: true
   - name: FPGA digital logic
     summary: Implemented combinational and sequential logic with input and output interfaces on an Intel DE0-CV FPGA.
     tags:

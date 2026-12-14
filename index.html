@@ -56,10 +56,11 @@ layout: default
   <div class="grid{% if group.compact %} compact{% endif %}">
     {% for p in group.items %}
     <article class="card">
-      {% if p.image %}<img class="{{ p.fit }}" src="{{ p.image }}" alt="{{ p.alt }}" loading="lazy">{% endif %}
+      {% if p.image %}{% if p.writeup %}<a href="{{ p.url }}">{% endif %}<img class="{{ p.fit }}" src="{{ p.image }}" alt="{{ p.alt }}" loading="lazy">{% if p.writeup %}</a>{% endif %}{% endif %}
       <div class="body">
         <h3>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
         <p>{{ p.summary }}</p>
+        {% if p.writeup %}<p class="more"><a href="{{ p.url }}">Read the full write-up →</a></p>{% endif %}
         <ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
       </div>
     </article>
