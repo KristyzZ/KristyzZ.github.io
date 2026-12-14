@@ -1,0 +1,54 @@
+# Sections shown on the home page, in this order.
+- id: experience
+  title: Experience
+  entries:
+    - role: Embedded System Engineering Intern
+      org: Teltonika · Vilnius, Lithuania
+      logo: https://upload.wikimedia.org/wikipedia/commons/d/dd/TELTONIKA-LOGO-BLUE-RGB.svg
+      dates: May – Jul 2026
+      details: Developed embedded Linux applications in C for ARM-based networking devices running OpenWrt. Integrated system services over UBUS, added Tuya Cloud SDK and MQTT communication to an IoT daemon, and implemented system telemetry.
+    - role: Analog IC Design Summer School
+      org: National Cheng Kung University · Tainan, Taiwan
+      logo: https://upload.wikimedia.org/wikipedia/en/8/83/National_Cheng_Kung_University_logo.svg
+      dates: Jul – Aug 2025
+      details: Designed and tested a single-ended differential two-stage CMOS op-amp in 0.18 µm technology, sizing transistors to meet gain, phase margin, bandwidth and slew rate targets. Scored 92/100, ranking 10th of 29.
+- id: education
+  title: Education
+  entries:
+    - role: B.Sc. in Computer Engineering
+      org: VILNIUS TECH · Vilnius, Lithuania
+      logo: https://upload.wikimedia.org/wikipedia/commons/1/12/VILNIUS-TECH-LT.png
+      dates: Sep 2024 – present
+    - role: Erasmus+ Exchange
+      org: ISEP, Polytechnic Institute of Porto · Porto, Portugal
+      logo: https://upload.wikimedia.org/wikipedia/commons/a/ad/Isep-logo.png
+      dates: Sep 2025 – Feb 2026
+    - role: Analog IC Design Summer School
+      org: National Cheng Kung University · Tainan, Taiwan
+      logo: https://upload.wikimedia.org/wikipedia/en/8/83/National_Cheng_Kung_University_logo.svg
+      dates: Jul – Aug 2025
+- id: activities
+  title: Activities
+  entries:
+    - role: Entrepreneurship & Finance Club
+      org: Founder
+      details: Started a student-led finance and entrepreneurship club.
+    - role: Hour of Code
+      org: Volunteer mentor
+      details: Mentored students in programming and problem solving.
+    - role: Hackathons
+      org: Participant
+      details: Collaborated on hardware and software prototypes under time constraints.
+- id: skills
+  title: Skills
+  entries:
+    - role: Languages
+      details: C, C++, Python, Java, SQL, JavaScript, HTML/CSS
+    - role: Embedded systems
+      details: ESP32/ESP8266, Arduino, Raspberry Pi, RP2040, ATmega128, PIC16F84A, OpenWrt
+    - role: Hardware
+      details: PCB design, analog electronics, soldering, circuit prototyping, sensor integration
+    - role: EDA and simulation
+      details: Cadence Virtuoso, Altium Designer, KiCad, Quartus Prime, MATLAB
+    - role: Tools
+      details: Linux, Git, GCC, VS Code

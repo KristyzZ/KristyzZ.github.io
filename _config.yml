@@ -1,0 +1,8 @@
+title: Kristijonas Čepelis
+description: Computer engineering student at Vilnius TECH. Embedded systems, PCB design and software.
+url: "https://kristyzz.github.io"
+baseurl: ""
+lang: en
+github_username: KristyzZ
+permalink: /blog/:year/:month/:slug/
+markdown: kramdown

@@ -1,0 +1,59 @@
+---
+layout: default
+---
+<section class="hero">
+  <canvas aria-hidden="true"></canvas>
+  <div class="hero-inner">
+  <p class="eyebrow">Computer engineering · Vilnius TECH</p>
+  <h1>I design circuit boards and write the software that runs on them.</h1>
+  <p class="lead">I'm Kristijonas, a computer engineering student interested in embedded systems, networking, electronics design and software development. In 2026 I interned at Teltonika, writing embedded Linux applications in C.</p>
+  <p class="actions">
+    <a class="button" href="#projects">See my projects</a>
+    <a class="button ghost" href="https://github.com/{{ site.github_username }}">GitHub profile</a>
+    <a class="button ghost" href="https://www.linkedin.com/in/kristijonas-cepelis/">LinkedIn</a>
+    <a class="button ghost" href="mailto:kristijonas.cepelis@gmail.com">Email me</a>
+  </p>
+    <p class="probe" aria-hidden="true">move to probe the board</p>
+  </div>
+</section>
+<script src="{{ '/assets/hero.js' | relative_url }}" defer></script>
+
+<section id="projects">
+  {% for group in site.data.projects %}
+  <h2>{{ group.title }}</h2>
+  <div class="grid">
+    {% for p in group.items %}
+    <article class="card">
+      {% if p.image %}<img class="{{ p.fit }}" src="{{ p.image }}" alt="{{ p.alt }}" loading="lazy">{% endif %}
+      <div class="body">
+        <h3>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+        <p>{{ p.summary }}</p>
+        <ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</section>
+
+{% for section in site.data.resume %}
+<section id="{{ section.id }}">
+  <h2>{{ section.title }}</h2>
+  {% for e in section.entries %}
+  <div class="entry">
+    <p class="meta">{{ e.dates }}</p>
+    <div>
+      {% if e.logo %}<img class="logo" src="{{ e.logo }}" alt="{{ e.org }} logo" loading="lazy">{% endif %}
+      <h3>{{ e.role }}</h3>
+      <p class="org">{{ e.org }}</p>
+      <p>{{ e.details }}</p>
+    </div>
+  </div>
+  {% endfor %}
+</section>
+{% endfor %}
+
+<section>
+  <h2>About</h2>
+  <p>During my studies I want to do more than learn theory: I like applying it to real projects, because that is how I understand real engineering decisions. I value responsibility, consistent work, problem solving, creativity and teamwork, and I aim to become a strong engineer who helps build useful, innovative things.</p>
+</section>
