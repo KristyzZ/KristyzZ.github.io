@@ -1,77 +1,117 @@
-- title: Hardware design
+- title: PCB and electronics
   items:
-    - name: STM32 GNSS and IMU board
-      url: https://github.com/KristyzZ/STM32-GNSS-IMU-PCB
-      summary: Six-layer Altium design around an STM32F427, with a GNSS receiver, motion sensors, DDR2 memory, USB and power regulation.
-      tags: [Altium, STM32, 6-layer PCB]
-      image: https://raw.githubusercontent.com/KristyzZ/STM32-GNSS-IMU-PCB/HEAD/docs/images/stm-3d.jpg
-      alt: 3D CAD view of the STM32 board
-    - name: Guitar distortion pedal
-      url: https://github.com/KristyzZ/Distortion-Pedal-PCB
-      summary: A compact high-gain pedal inspired by the Acapulco Gold circuit, using two cascaded LM386 stages. I have built and tested an LM386 distortion pedal, troubleshooting noise and stability.
-      tags: [Altium, Analog audio]
-      image: https://raw.githubusercontent.com/KristyzZ/Distortion-Pedal-PCB/HEAD/docs/images/pedal-3d.jpg
-      alt: 3D CAD view of the distortion pedal board
-    - name: Amplifier to ADC board
-      url: https://github.com/KristyzZ/Amplifier-to-ADC
-      summary: An op-amp front end feeding an 8-bit ADC, with each output bit shown on an LED.
-      tags: [Altium, Mixed signal]
-      image: https://raw.githubusercontent.com/KristyzZ/Amplifier-to-ADC/HEAD/docs/images/adc-3d.jpg
-      alt: 3D CAD view of the amplifier and ADC board
-    - name: 3PDT footswitch board
-      url: https://github.com/KristyzZ/3PDT-Board-PCB
-      summary: A small true-bypass daughterboard that keeps guitar pedal switch wiring tidy.
-      tags: [Altium, PCB]
-      image: https://raw.githubusercontent.com/KristyzZ/3PDT-Board-PCB/HEAD/docs/images/3pdt-3d.jpg
-      alt: 3D CAD view of the footswitch board
-
-- title: Embedded Linux and C
+  - name: STM32 GNSS and IMU board
+    url: https://github.com/KristyzZ/STM32-GNSS-IMU-PCB
+    summary: Six-layer Altium design around an STM32F427, with a GNSS receiver, motion sensors, DDR2 memory, USB and power regulation.
+    tags:
+    - Altium
+    - STM32
+    - 6-layer PCB
+    image: https://raw.githubusercontent.com/KristyzZ/STM32-GNSS-IMU-PCB/HEAD/docs/images/stm-3d.jpg
+    alt: 3D CAD view of the STM32 board
+  - name: Amplifier to ADC board
+    url: https://github.com/KristyzZ/Amplifier-to-ADC
+    summary: An op-amp front end feeding an 8-bit ADC, with each output bit shown on an LED.
+    tags:
+    - Altium
+    - Mixed signal
+    image: https://raw.githubusercontent.com/KristyzZ/Amplifier-to-ADC/HEAD/docs/images/adc-3d.jpg
+    alt: 3D CAD view of the amplifier and ADC board
+  - name: Guitar distortion pedal
+    url: https://github.com/KristyzZ/Distortion-Pedal-PCB
+    summary: A compact high-gain pedal inspired by the Acapulco Gold circuit, using two cascaded LM386 stages. I have built and tested an LM386 distortion pedal, troubleshooting noise and stability.
+    tags:
+    - Altium
+    - Analog audio
+    image: https://raw.githubusercontent.com/KristyzZ/Distortion-Pedal-PCB/HEAD/docs/images/pedal-3d.jpg
+    alt: 3D CAD view of the distortion pedal board
+  - name: 3PDT footswitch board
+    url: https://github.com/KristyzZ/3PDT-Board-PCB
+    summary: A small true-bypass daughterboard that keeps guitar pedal switch wiring tidy.
+    tags:
+    - Altium
+    - PCB
+    image: https://raw.githubusercontent.com/KristyzZ/3PDT-Board-PCB/HEAD/docs/images/3pdt-3d.jpg
+    alt: 3D CAD view of the footswitch board
+- title: IC and digital design
   items:
-    - name: RutOS Tuya daemon
-      url: https://github.com/KristyzZ/RutOS-Tuya-Daemon
-      summary: A Tuya IoT daemon packaged for RutOS routers, with an API service for the web interface.
-      tags: [C, RutOS, Lua]
-    - name: UBUS module for ESP
-      url: https://github.com/KristyzZ/UBUS-for-ESP
-      summary: A UBUS module for controlling an ESP microcontroller over a serial connection.
-      tags: [C, UBUS, OpenWrt]
-    - name: Tuya system monitor
-      url: https://github.com/KristyzZ/tuya-daemon
-      summary: A Linux daemon that connects to the Tuya IoT cloud as a system monitoring agent.
-      tags: [C, Linux, CMake]
-
-- title: Also built
+  - name: CMOS two-stage op-amp
+    summary: Single-ended differential two-stage amplifier in 0.18 µm technology, sized and simulated to meet gain, phase margin, bandwidth and slew rate targets.
+    tags:
+    - Analog IC
+    - 0.18 µm
+    - Cadence Virtuoso
+  - name: FPGA digital logic
+    summary: Implemented combinational and sequential logic with input and output interfaces on an Intel DE0-CV FPGA.
+    tags:
+    - Verilog
+    - Quartus Prime
+    - FPGA
+- title: Embedded systems
   items:
-    - name: Linux From Scratch
-      summary: Built a Linux system from source, configuring the toolchain, kernel and utilities, and minimised it to about 2 MB.
-      tags: [Linux, GCC, Bash]
-    - name: FPGA digital logic
-      summary: Implemented combinational and sequential logic with input and output interfaces on an Intel DE0-CV FPGA.
-      tags: [Verilog, Quartus Prime, FPGA]
-
-- title: Apps and systems
+  - name: Helmetto
+    url: https://github.com/KristyzZ/Helmetto
+    summary: Team project for child e-scooter safety. I worked in a team on a wireless ESP helmet-monitoring prototype with connection-loss alerts at Unfair Weekend; the repo also has a parent app.
+    tags:
+    - ESP8266
+    - ESP32
+    - C++
+    - Team project
+  - name: UBUS module for ESP
+    url: https://github.com/KristyzZ/UBUS-for-ESP
+    summary: A UBUS module for controlling an ESP microcontroller over a serial connection.
+    tags:
+    - C
+    - UBUS
+    - OpenWrt
+  - name: RutOS Tuya daemon
+    url: https://github.com/KristyzZ/RutOS-Tuya-Daemon
+    summary: A Tuya IoT daemon packaged for RutOS routers, with an API service for the web interface.
+    tags:
+    - C
+    - RutOS
+    - Lua
+  - name: Tuya system monitor
+    url: https://github.com/KristyzZ/tuya-daemon
+    summary: A Linux daemon that connects to the Tuya IoT cloud as a system monitoring agent.
+    tags:
+    - C
+    - Linux
+    - CMake
+  - name: Linux From Scratch
+    summary: Built a Linux system from source, configuring the toolchain, kernel and utilities, and minimised it to about 2 MB.
+    tags:
+    - Linux
+    - GCC
+    - Bash
+- title: Software on the side
+  compact: true
   items:
-    - name: Unplugged
-      url: https://github.com/KristyzZ/Unplugged
-      summary: Team prototype for Vilnius Hack 2026. A native iOS app that brings EV charging stations from different operators into one place, with trip planning and simulated payments.
-      tags: [Swift, SwiftUI, Hackathon, Team project]
-      image: https://raw.githubusercontent.com/KristyzZ/Unplugged/HEAD/ios/Unplugged/Assets.xcassets/AppIcon.appiconset/AppIcon.png
-      alt: Unplugged app icon
-      fit: icon
-    - name: Helmetto
-      url: https://github.com/KristyzZ/Helmetto
-      summary: Team project for child e-scooter safety, with a wireless helmet-monitoring prototype built at Unfair Weekend. Tags on the helmet and scooter report to a parent app that alerts on a missing helmet, a crash or leaving a safe zone.
-      tags: [TypeScript, React, ESP8266, Team project]
-      image: https://raw.githubusercontent.com/KristyzZ/Helmetto/HEAD/docs/screenshots/dashboard-helmet-alert-dark.png
-      alt: Helmetto parent app showing a helmet alert
-      fit: phone
-    - name: SnapKit
-      url: https://github.com/KristyzZ/snapkit-macos
-      summary: A native, offline screenshot manager for the macOS menu bar, with scrolling capture, screen recording, annotation, redaction and searchable history.
-      tags: [Swift, SwiftUI, AppKit, macOS]
-      image: https://raw.githubusercontent.com/KristyzZ/snapkit-macos/HEAD/docs/images/selection.png
-      alt: SnapKit selecting an area of the screen
-    - name: Byte
-      url: https://github.com/KristyzZ/byte-ios
-      summary: A personal, local-first calorie and workout tracker for iPhone that uses on-device Apple Intelligence to estimate meals.
-      tags: [Swift, SwiftData, iOS]
+  - name: SnapKit
+    url: https://github.com/KristyzZ/snapkit-macos
+    summary: A native, offline screenshot manager for the macOS menu bar, with scrolling capture, screen recording, annotation, redaction and searchable history.
+    tags:
+    - Swift
+    - SwiftUI
+    - AppKit
+    - macOS
+    image: https://raw.githubusercontent.com/KristyzZ/snapkit-macos/HEAD/docs/images/selection.png
+    alt: SnapKit selecting an area of the screen
+  - name: Byte
+    url: https://github.com/KristyzZ/byte-ios
+    summary: A personal, local-first calorie and workout tracker for iPhone that uses on-device Apple Intelligence to estimate meals.
+    tags:
+    - Swift
+    - SwiftData
+    - iOS
+  - name: Unplugged
+    url: https://github.com/KristyzZ/Unplugged
+    summary: Team prototype for Vilnius Hack 2026. A native iOS app that brings EV charging stations from different operators into one place, with trip planning and simulated payments.
+    tags:
+    - Swift
+    - SwiftUI
+    - Hackathon
+    - Team project
+    image: https://raw.githubusercontent.com/KristyzZ/Unplugged/HEAD/ios/Unplugged/Assets.xcassets/AppIcon.appiconset/AppIcon.png
+    alt: Unplugged app icon
+    fit: icon

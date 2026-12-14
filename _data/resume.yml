@@ -42,13 +42,13 @@
 - id: skills
   title: Skills
   entries:
-    - role: Languages
-      details: C, C++, Python, Java, SQL, JavaScript, HTML/CSS
-    - role: Embedded systems
-      details: ESP32/ESP8266, Arduino, Raspberry Pi, RP2040, ATmega128, PIC16F84A, OpenWrt
     - role: Hardware
       details: PCB design, analog electronics, soldering, circuit prototyping, sensor integration
     - role: EDA and simulation
       details: Cadence Virtuoso, Altium Designer, KiCad, Quartus Prime, MATLAB
+    - role: Embedded systems
+      details: ESP32/ESP8266, Arduino, Raspberry Pi, RP2040, ATmega128, PIC16F84A, OpenWrt
+    - role: Languages
+      details: C, C++, Python, Java, SQL, JavaScript, HTML/CSS
     - role: Tools
       details: Linux, Git, GCC, VS Code

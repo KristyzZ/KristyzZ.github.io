@@ -4,24 +4,56 @@ layout: default
 <section class="hero">
   <canvas aria-hidden="true"></canvas>
   <div class="hero-inner">
-  <p class="eyebrow">Computer engineering · Vilnius TECH</p>
-  <h1>I design circuit boards and write the software that runs on them.</h1>
-  <p class="lead">I'm Kristijonas, a computer engineering student interested in embedded systems, networking, electronics design and software development. In 2026 I interned at Teltonika, writing embedded Linux applications in C.</p>
+  <p class="eyebrow">Embedded · IC design · Hardware · DSP</p>
+  <h1>I design electronics, from transistors to circuit boards.</h1>
+  <p class="lead">I'm Kristijonas, a computer engineering student at Vilnius TECH interested in embedded systems, analog and digital IC design, electronic hardware and digital signal processing.</p>
   <p class="actions">
-    <a class="button" href="#projects">See my projects</a>
+    <a class="button" href="#projects">See my hardware</a>
     <a class="button ghost" href="https://github.com/{{ site.github_username }}">GitHub profile</a>
     <a class="button ghost" href="https://www.linkedin.com/in/kristijonas-cepelis/">LinkedIn</a>
     <a class="button ghost" href="mailto:kristijonas.cepelis@gmail.com">Email me</a>
   </p>
     <p class="probe" aria-hidden="true">move to probe the board</p>
+    <p class="scope-label" aria-hidden="true">low-pass filter demo: <span class="raw">input</span> → <span class="out">output</span></p>
   </div>
 </section>
 <script src="{{ '/assets/hero.js' | relative_url }}" defer></script>
 
+<section>
+  <h2>What I work on</h2>
+  <div class="areas">
+    <article class="area">
+      <h3>Analog IC design</h3>
+      <p>Designed and tested a two-stage CMOS op-amp in 0.18 µm at NCKU, using transistor sizing and simulation.</p>
+      <p class="meta">Cadence Virtuoso</p>
+    </article>
+    <article class="area">
+      <h3>Digital design</h3>
+      <p>Combinational and sequential logic with input and output interfaces on an Intel DE0-CV FPGA.</p>
+      <p class="meta">Verilog · Quartus Prime</p>
+    </article>
+    <article class="area">
+      <h3>Electronic hardware</h3>
+      <p>Schematics and PCB layouts, from small analog boards to a six-layer STM32 design, plus soldering and prototyping.</p>
+      <p class="meta">Altium · KiCad</p>
+    </article>
+    <article class="area">
+      <h3>Embedded systems</h3>
+      <p>Embedded Linux in C for ARM networking devices at Teltonika, and microcontroller projects.</p>
+      <p class="meta">C · OpenWrt · STM32 · ESP</p>
+    </article>
+    <article class="area">
+      <h3>Signal processing</h3>
+      <p>An area I am interested in and want to build more in.</p>
+      <p class="meta">DSP · MATLAB</p>
+    </article>
+  </div>
+</section>
+
 <section id="projects">
   {% for group in site.data.projects %}
   <h2>{{ group.title }}</h2>
-  <div class="grid">
+  <div class="grid{% if group.compact %} compact{% endif %}">
     {% for p in group.items %}
     <article class="card">
       {% if p.image %}<img class="{{ p.fit }}" src="{{ p.image }}" alt="{{ p.alt }}" loading="lazy">{% endif %}
