@@ -36,11 +36,16 @@
 - title: IC and digital design
   items:
   - name: CMOS two-stage op-amp
-    summary: Single-ended differential two-stage amplifier in 0.18 µm technology, sized and simulated to meet gain, phase margin, bandwidth and slew rate targets.
+    summary: 'Team final project at the NCKU summer school: a 0.18 µm single-ended differential op-amp, taken through layout with clean DRC and LVS. Post-layout simulation: 67.7 dB gain, 64.6° phase margin, 178.7 MHz unity-gain bandwidth and 104 V/µs slew rate, all within spec.'
     tags:
     - Analog IC
     - 0.18 µm
-    - Cadence Virtuoso
+    - Common centroid
+    - DRC / LVS
+    - Team project
+    image: /assets/projects/opamp-layout.jpg
+    alt: Chip layout of the two-stage op-amp
+    fit: chip
   - name: FPGA digital logic
     summary: Implemented combinational and sequential logic with input and output interfaces on an Intel DE0-CV FPGA.
     tags:

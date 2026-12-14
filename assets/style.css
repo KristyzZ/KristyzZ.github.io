@@ -59,3 +59,4 @@ footer{margin-top:72px;padding-bottom:32px;color:var(--muted);font-size:.85rem}
 .hero .scope-label{color:var(--muted);font:.75rem ui-monospace,Menlo,monospace;margin:4px 0 0}
 .scope-label .raw{opacity:.7}.scope-label .out{color:var(--accent)}
 .hero-inner{padding-bottom:130px}
+.card img.chip{background:#000}
