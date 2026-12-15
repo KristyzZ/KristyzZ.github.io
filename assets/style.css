@@ -58,7 +58,7 @@ footer{margin-top:72px;padding-bottom:32px;color:var(--muted);font-size:.85rem}
 .compact .card img{display:none}
 .hero .scope-label{color:var(--muted);font:.75rem ui-monospace,Menlo,monospace;margin:4px 0 0}
 .scope-label .raw{opacity:.7}.scope-label .out{color:var(--accent)}
-.hero-inner{padding-bottom:130px}
+.hero-inner{padding-bottom:40px}
 .card img.chip{background:#000}
 /* Project write-ups. */
 .post{margin:40px auto 0}
