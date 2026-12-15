@@ -39,8 +39,7 @@
 
   // IC packages sitting on the board (right-hand side, clear of the text).
   function placeChips() {
-    chips = w < 800 ? [] : [['STM32F427', .80, .22, 96, 96], ['LM386', .70, .55, 84, 48], ['OPAMP', .88, .60, 68, 68], ['FPGA', .62, .14, 72, 72]]
-      .map(([name, fx, fy, cw, ch]) => ({ name, x: Math.round(w * fx), y: Math.round(h * fy), w: cw, h: ch }));
+    chips = [];
   }
 
   function drawChips() {
