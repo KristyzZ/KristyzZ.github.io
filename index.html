@@ -11,7 +11,7 @@ layout: default
     <a class="button" href="#projects">See my hardware</a>
     <a class="button ghost" href="https://github.com/{{ site.github_username }}">GitHub profile</a>
     <a class="button ghost" href="https://www.linkedin.com/in/kristijonas-cepelis/">LinkedIn</a>
-    <a class="button ghost" href="mailto:kristijonas.cepelis@gmail.com">Email me</a>
+    <a class="button ghost" id="email" href="https://www.linkedin.com/in/kristijonas-cepelis/" data-u="kristijonas.cepelis" data-d="gmail.com">Email me</a>
   </p>
     <p class="probe" aria-hidden="true">move to tilt the board</p>
   </div>
@@ -89,3 +89,10 @@ layout: default
   <h2>About</h2>
   <p>During my studies I want to do more than learn theory: I like applying it to real projects, because that is how I understand real engineering decisions. I value responsibility, consistent work, problem solving, creativity and teamwork, and I aim to become a strong engineer who helps build useful, innovative things.</p>
 </section>
+<script>
+  // Assemble the address at runtime so scrapers reading the HTML do not find it.
+  (function () {
+    var a = document.getElementById("email");
+    if (a) a.href = "mailto:" + a.dataset.u + "@" + a.dataset.d;
+  })();
+</script>
