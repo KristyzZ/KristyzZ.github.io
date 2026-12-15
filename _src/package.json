@@ -1,0 +1,1 @@
+{ "private": true, "description": "Build tooling for the 3D hero bundle", "devDependencies": { "esbuild": "^0.25.0", "three": "0.187.0" } }

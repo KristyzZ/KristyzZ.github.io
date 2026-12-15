@@ -1,0 +1,24 @@
+---
+layout: default
+title: 3D hero prototype
+permalink: /hero-3d/
+noindex: true
+---
+<section class="hero">
+  <canvas aria-hidden="true"></canvas>
+  <div class="hero-inner">
+  <p class="eyebrow">Embedded · IC design · Hardware · DSP</p>
+  <h1>I design electronics, from transistors to circuit boards.</h1>
+  <p class="lead">I'm Kristijonas, a computer engineering student at Vilnius TECH interested in embedded systems, analog and digital IC design, electronic hardware and digital signal processing.</p>
+  <p class="actions">
+    <a class="button" href="{{ '/#projects' | relative_url }}">See my hardware</a>
+    <a class="button ghost" href="https://github.com/{{ site.github_username }}">GitHub profile</a>
+    <a class="button ghost" href="https://www.linkedin.com/in/kristijonas-cepelis/">LinkedIn</a>
+    <a class="button ghost" href="mailto:kristijonas.cepelis@gmail.com">Email me</a>
+  </p>
+    <p class="probe" aria-hidden="true">move to tilt the board</p>
+  </div>
+</section>
+<script type="module" src="{{ '/assets/hero-3d.js' | relative_url }}"></script>
+
+<p>This is a prototype of the hero drawn with three.js. Compare it with the <a href="{{ '/' | relative_url }}">current 2D version</a>.</p>
